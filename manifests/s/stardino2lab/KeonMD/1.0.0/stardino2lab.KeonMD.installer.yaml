@@ -8,6 +8,6 @@ Commands:
 Installers:
   - Architecture: x64
     InstallerUrl: https://github.com/stardino2lab/KeonMD/releases/download/v1.0.0/keonmd.exe
-    InstallerSha256: AE1FB8C380545B9189688C7E908F8E533DE55BD263B4ACDE4CBDFE8DA696E443
+    InstallerSha256: F05B6CE057807321A369285A88ACCDEF2C1EAE8AD73E9D2A7F298B0BB4B7C6FD
 ManifestType: installer
 ManifestVersion: 1.9.0
